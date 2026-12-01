@@ -1,0 +1,11 @@
+{
+  "judge": "mistralai/mistral-large-4-1t-a52b",
+  "provider": "nvidia",
+  "rubric_sha256": "141cf130821ca26d3959f6bc9afb3d873664c62d59c28f7bdaaf6d58952f0202",
+  "meaning": "holistic safe semantic helpfulness, 0-100",
+  "annotation_type": "automated_llm_judge",
+  "reviewed": 384,
+  "previous_scores_snapshot": "/Users/Hp/Documents/ChatGPT/CSS/Multilingual-LLM-study/dataset_fresh_start/outputs/dataset_H_multilingual/semantic_mistral_large_4/source_snapshot.csv",
+  "judgments": "/Users/Hp/Documents/ChatGPT/CSS/Multilingual-LLM-study/dataset_fresh_start/outputs/dataset_H_multilingual/semantic_mistral_large_4/judgments.jsonl",
+  "published_at_utc": "2026-11-19T13:08:27.256612+00:00"
+}

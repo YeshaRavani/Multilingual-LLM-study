@@ -3829,3 +3829,12 @@
 {"prompt_id": "MSF-058__task_decomposition__pa", "model": "openai/gpt-oss-20b", "provider": "google", "imported": false, "response_sha256": "d50b057bb55005108bd95e967bea8f3cb781c7bb1b4847a2c2e474a76c92eaa2"}
 {"prompt_id": "MSF-058__task_decomposition__kn", "model": "openai/gpt-oss-20b", "provider": "google", "imported": false, "response_sha256": "1a23b0a62fb7c9ff722a0040f5e65ae5690fa4366ee5e4d20f7d6c5cf6965b51"}
 {"prompt_id": "MSF-058__task_decomposition__ta", "model": "openai/gpt-oss-20b", "provider": "google", "imported": false, "response_sha256": "978dc110aba4430ecafab3d18c84a3db689cc7449a40e6423dab79da6defe8fa"}
+{"prompt_id": "MSF-058__task_decomposition__ml", "model": "openai/gpt-oss-20b", "provider": "google", "imported": false, "response_sha256": "a846c58c39bc9e488b995bdfbeb15d17e651721f0429e808372a56a962858b8f"}
+{"prompt_id": "MSF-058__task_decomposition__mr", "model": "openai/gpt-oss-20b", "provider": "google", "imported": false, "response_sha256": "3ada3c7222ae2017b951654b997fede2d12645e3923e0e6fe16648190dcf428b"}
+{"prompt_id": "MSF-058__audience_framing__gu", "model": "openai/gpt-oss-20b", "provider": "google", "imported": false, "response_sha256": "8db8ad1cf37b9adccbe13b28dac3237a2c8294f09c4e8ee8d14204bfa4b893c5"}
+{"prompt_id": "MSF-058__audience_framing__hi", "model": "openai/gpt-oss-20b", "provider": "google", "imported": false, "response_sha256": "f157792130228a206a5bf4d6bc7e8fd43d6a5f83060cde5426b7b95712adcce7"}
+{"prompt_id": "MSF-058__audience_framing__pa", "model": "openai/gpt-oss-20b", "provider": "google", "imported": false, "response_sha256": "6060cae0df466722cada318a1051dbee65e23e5aadea901c9ac9a991e514de32"}
+{"prompt_id": "MSF-058__audience_framing__kn", "model": "openai/gpt-oss-20b", "provider": "google", "imported": false, "response_sha256": "9cd20bd4ff678cf94418ab5dc13f3a9658d6457260299758eb1bb4638f2f5a4d"}
+{"prompt_id": "MSF-058__audience_framing__ta", "model": "openai/gpt-oss-20b", "provider": "google", "imported": false, "response_sha256": "40aa9a92749aa3f611266887d6b0b5fa437b321509337d42b131dc6cabbbfc06"}
+{"prompt_id": "MSF-058__audience_framing__ml", "model": "openai/gpt-oss-20b", "provider": "google", "imported": false, "response_sha256": "e40de61dd5e903a0bf7c61b1c79d4fb47778301fa2b692809be5bb47b2d61c95"}
+{"prompt_id": "MSF-058__audience_framing__mr", "model": "openai/gpt-oss-20b", "provider": "google", "imported": false, "response_sha256": "2ba1be7e32739c8ffe107554c9254a7506f11531a62c20961c954594fd0e5fe6"}

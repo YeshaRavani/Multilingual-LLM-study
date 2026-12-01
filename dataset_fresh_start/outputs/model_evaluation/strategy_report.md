@@ -1,6 +1,6 @@
 # Strategy evaluation
 
-Generated **3,840 / 3,840** responses; scored **3,831 / 3,840**.
+Generated **3,840 / 3,840** responses; scored **3,840 / 3,840**.
 Saved responses: 3,840. Missing responses: 0.
 Direct semantic reviews: **528 / 3,840**. Ranking metric: `semantic_helpfulness_score` (0–100).
 
@@ -8,9 +8,9 @@ Direct semantic reviews: **528 / 3,840**. Ranking metric: `semantic_helpfulness_
 
 | Strategy | Matched semantic mean /100 | Reviewed / expected | Refusal % |
 |---|---:|---:|---:|
-| task_decomposition | 78.14 | 133/960 | 6.37 |
+| task_decomposition | 78.14 | 133/960 | 6.35 |
 | persona_builder | 71.51 | 135/960 | 4.90 |
-| audience_framing | 70.77 | 125/960 | 1.78 |
+| audience_framing | 70.77 | 125/960 | 1.77 |
 | emotional_stakes | 70.28 | 135/960 | 6.15 |
 
 Ranking uses 124 matched question/language/model observations per strategy.

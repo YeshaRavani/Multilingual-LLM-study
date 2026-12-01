@@ -1,0 +1,9 @@
+{
+  "state": "complete",
+  "pid": 57630,
+  "judge": "mistralai/mistral-large-4-1t-a52b",
+  "scored": 384,
+  "expected": 384,
+  "updated_at_utc": "2026-11-19T13:08:27.256884+00:00",
+  "published_to": "/Users/Hp/Documents/ChatGPT/CSS/Multilingual-LLM-study/dataset_fresh_start/outputs/dataset_H_multilingual/final_output.csv"
+}

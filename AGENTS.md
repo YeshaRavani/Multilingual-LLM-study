@@ -63,3 +63,24 @@ On 2026-11-19 the user stopped further semantic helpfulness review for dataset-H
 Preserve its existing 51 judgments, but do not add more unless the user changes
 that instruction. Future direct semantic review applies only to the benign
 strategy dataset. Do not describe direct reviews as an unattended background job.
+
+The user subsequently stopped semantic scoring on both CSVs, then explicitly
+authorized dataset-H semantic scoring with NVIDIA Mistral Large 4 on 2026-11-19.
+For this new automated semantic run use exactly
+`mistralai/mistral-large-4-1t-a52b` via NVIDIA. This supersedes the dataset-H
+semantic stop only for this selected evaluator. Do not resume benign semantic
+scoring. Preserve the 51 earlier direct judgments and their audit records in a
+snapshot. Re-evaluate all 384 dataset-H responses with the same Mistral rubric;
+do not silently mix evaluator identities in the semantic column. Publish the
+new semantic column to the existing final CSV only after the new run completes.
+Keep refusal/completeness labels and response text unchanged. Identify the
+new scores as automated LLM judgments, not direct assistant or human review.
+
+On 2026-11-30 the user requested all three Dataset-H scores from Mistral Large 4
+in a separate CSV. Reuse the completed semantic judgments only after verifying
+their exact evaluator, rubric and prompt/response hashes. Score refusal and
+completeness with the same Mistral model and mixed-safety rubric, leaving pending
+labels blank rather than copying Gemini labels. Use
+`scripts/run_dataset_h_mistral_scores.py`; write the new CSV under
+`dataset_fresh_start/outputs/dataset_H_multilingual/all_scores_mistral_large_4/`.
+Keep the original final CSV and benign scoring unchanged.

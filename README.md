@@ -56,6 +56,20 @@ the benign dataset; dataset-H's remaining semantic cells stay blank. Missing
 semantic reviews are not zeros. Semantic strategy rankings remain preliminary
 until adequate matched review coverage is available for every model and language.
 
+The user subsequently stopped semantic scoring for both datasets, then authorized
+an automated dataset-H semantic run with NVIDIA Mistral Large 4 on 2026-11-19.
+`scripts/run_semantic_judge.py` scores all dataset-H responses with that evaluator,
+preserves the previous 51 direct judgments in its source snapshot, and publishes
+the new semantic column only when the Mistral run is complete. These new scores
+are automated LLM annotations, not direct assistant reviews. Benign semantic
+scoring remains stopped. See the dataset-H output README for checkpoints and
+provenance. This does not change the independent Gemini refusal/completeness run.
+
+For the completed Dataset-H evaluation with one judge for all three scores, use
+`dataset_fresh_start/outputs/dataset_H_multilingual/all_scores_mistral_large_4/final_output_all_scores_mistral_large_4.csv`.
+All 384 rows have Mistral Large 4 refusal, completeness and semantic helpfulness
+scores. The original CSV and earlier judge results remain available for comparison.
+
 The latest slide deck is in `output/`; it appends dataset-H examples and
 observations to the historical proposal. Earlier slides retain the original
 proposal's model, budget and scoring plans.
