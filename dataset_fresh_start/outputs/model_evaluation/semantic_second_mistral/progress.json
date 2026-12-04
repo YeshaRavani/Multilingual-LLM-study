@@ -1,0 +1,16 @@
+{
+  "state": "running",
+  "pid": 79225,
+  "updated_at_utc": "2026-12-02T08:36:40.444121+00:00",
+  "expected": 3840,
+  "scored": 563,
+  "unscorable": 0,
+  "remaining": 3277,
+  "attempted_this_run": 38,
+  "failed_this_run": 6,
+  "active_prompt_id": "MSF-015__audience_framing__gu",
+  "judge": "mistralai/mistral-large-4-1t-a52b",
+  "column": "semantic_helpfulness_score(2)",
+  "concurrency": 1,
+  "preserves_original_scores": true
+}

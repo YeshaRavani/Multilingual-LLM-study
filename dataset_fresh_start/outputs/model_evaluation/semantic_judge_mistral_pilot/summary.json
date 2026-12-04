@@ -1,0 +1,10 @@
+{
+  "planned": 32,
+  "completed": 5,
+  "overlap": 4,
+  "mean_absolute_difference": 16.5,
+  "mean_signed_difference_judge_minus_assistant": 16.0,
+  "within_10_points": 3,
+  "source_unchanged": true,
+  "full_run_started": false
+}
